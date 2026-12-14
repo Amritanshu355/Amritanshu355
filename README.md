@@ -85,10 +85,10 @@ I'm Amritanshu, a Computer Science student focused on **Artificial Intelligence,
               AI × DATA × SECURITY
 ```
 
-</td>
-<td width="50%" align="center">
-<img src="https://raw.githubusercontent.com/Amritanshu355/Amritanshu355/output/github-snake-dark.svg" alt="Contribution snake"/>
-</td>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Amritanshu355/Amritanshu355/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+</p>
 </tr>
 </table>
 
