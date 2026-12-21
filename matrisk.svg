@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="530" height="138" viewBox="0 0 530 138">
+<title>MatRisk-Architecture • React and FastAPI</title>
+<defs>
+<radialGradient id="glow"><stop stop-color="#7e121c"/><stop offset="1" stop-color="#101215"/></radialGradient>
+<pattern id="mesh" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#fd3030" opacity=".34"/></pattern>
+</defs>
+<rect width="530" height="138" fill="#0c0e10"/>
+<rect x="4" y="4" width="520" height="129" rx="11" fill="#101215" stroke="#60656a" stroke-width="1.5"/>
+<ellipse cx="85" cy="70" rx="79" ry="62" fill="url(#glow)"/>
+<rect x="8" y="10" width="147" height="119" fill="url(#mesh)"/>
+<g stroke="#ff2630" stroke-width="2.7" stroke-linejoin="round" fill="#390910">
+<path d="M32 88 84 64 136 88 84 114Z"/><path d="M32 69 84 45 136 69 84 95Z"/><path d="M32 50 84 26 136 50 84 76Z" fill="#60101a"/>
+<path d="M59 38 109 62M59 62 109 38" stroke-width="1.6"/>
+<g fill="#fff"><circle cx="84" cy="50" r="5"/><circle cx="32" cy="50" r="4"/><circle cx="136" cy="50" r="4"/><circle cx="84" cy="26" r="4"/><circle cx="84" cy="76" r="4"/></g></g>
+<text x="176" y="61" fill="#fff" font-family="Arial, sans-serif" font-weight="bold" font-size="25">MatRisk-Architecture</text>
+<text x="176" y="98" fill="#c1c5cd" font-family="monospace" font-size="22">React · FastAPI</text>
+<path d="M476 54l19-19m-16 0h16v16" fill="none" stroke="#d7dce0" stroke-width="3" stroke-linecap="round"/>
+</svg>
