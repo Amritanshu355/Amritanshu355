@@ -1,34 +1,6 @@
-<p align="center">
-  <img width="100%" src="hero.png" alt="Amritanshu Anand — AI + Cybersecurity">
-</p>
+<img src="./profile-dark.svg" width="100%" alt="Amritanshu Anand — applied AI and defensive security. Featured projects, 14 tools, contribution activity and public pull requests.">
 
-<h3 align="center">Building tools for applied AI and defensive security.</h3>
-
-<p align="center">
-  <img width="78%" src="stack.png" alt="Python, TypeScript, React, PyTorch, Docker, Linux and Git"><br>
-  <img width="78%" src="tools.svg" alt="Java, C++, JavaScript, FastAPI, PostgreSQL, TensorFlow and GitHub Actions">
-</p>
-
-<img width="100%" src="projects.png" alt="Featured projects">
-
-<p align="center">
-  <a href="https://github.com/Amritanshu355/MatRisk-Architecture"><img width="49%" src="matrisk.svg" alt="MatRisk-Architecture — React and FastAPI"></a>
-  <a href="https://github.com/Amritanshu355/Python-Honeypot-System"><img width="49%" src="honeypot.png" alt="Python Honeypot System — Flask and SQLite"></a>
-  <br>
-  <a href="https://github.com/Amritanshu355/Quantum-Risk-Analyzer"><img width="49%" src="risk.png" alt="Quantum Risk Analyzer — Streamlit and Plotly"></a>
-  <a href="https://github.com/Amritanshu355/Ai-powered-test-automation-framework-Web-API-Testing"><img width="49%" src="tests.png" alt="AI Test Automation — TypeScript and Playwright"></a>
-</p>
-
-<img width="100%" src="github.png" alt="GitHub activity">
-
-<p align="center">
-  <a href="https://github.com/Amritanshu355?tab=overview"><img align="middle" width="68%" src="activity.svg" alt="Animated contribution snake — saved snapshot of my GitHub activity"></a>
-  <img align="middle" width="30%" src="icons.png" alt="Decorative icons for software development, security and AI">
-</p>
-
-<p align="center">
-  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3AAmritanshu355"><img width="100%" src="pull-requests.svg" alt="Public pull requests authored as of 22 Dec 2026 — 3 total, 3 open, 0 merged, 0 closed without merge"></a>
-</p>
+<p align="center"><a href="https://github.com/Amritanshu355/MatRisk-Architecture">MatRisk Architecture</a> · <a href="https://github.com/Amritanshu355/Python-Honeypot-System">Python Honeypot</a> · <a href="https://github.com/Amritanshu355/Quantum-Risk-Analyzer">Quantum Risk Analyzer</a> · <a href="https://github.com/Amritanshu355/Ai-powered-test-automation-framework-Web-API-Testing">AI Test Automation</a></p>
 
 <details>
 <summary><strong>Public pull requests · 22 December 2026</strong></summary>
