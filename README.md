@@ -1,28 +1,28 @@
 <p align="center">
-  <img width="100%" src="assets/hero.png" alt="Amritanshu Anand — AI + Cybersecurity">
+  <img width="100%" src="hero.png" alt="Amritanshu Anand — AI + Cybersecurity">
 </p>
 
 <h3 align="center">Building tools for applied AI and defensive security.</h3>
 
 <p align="center">
-  <img width="78%" src="assets/stack.png" alt="Python, TypeScript, React, PyTorch, Docker, Linux and Git">
+  <img width="78%" src="stack.png" alt="Python, TypeScript, React, PyTorch, Docker, Linux and Git">
 </p>
 
-<img width="100%" src="assets/projects.png" alt="Featured projects">
+<img width="100%" src="projects.png" alt="Featured projects">
 
 <p align="center">
-  <a href="https://github.com/Amritanshu355/Multi-Modal-AI"><img width="49%" src="assets/copilot.png" alt="AI Hiring Copilot — Python and FAISS"></a>
-  <a href="https://github.com/Amritanshu355/Python-Honeypot-System"><img width="49%" src="assets/honeypot.png" alt="Python Honeypot System — Flask and SQLite"></a>
+  <a href="https://github.com/Amritanshu355/Multi-Modal-AI"><img width="49%" src="copilot.png" alt="AI Hiring Copilot — Python and FAISS"></a>
+  <a href="https://github.com/Amritanshu355/Python-Honeypot-System"><img width="49%" src="honeypot.png" alt="Python Honeypot System — Flask and SQLite"></a>
   <br>
-  <a href="https://github.com/Amritanshu355/Quantum-Risk-Analyzer"><img width="49%" src="assets/risk.png" alt="Quantum Risk Analyzer — Streamlit and Plotly"></a>
-  <a href="https://github.com/Amritanshu355/Ai-powered-test-automation-framework-Web-API-Testing"><img width="49%" src="assets/tests.png" alt="AI Test Automation — TypeScript and Playwright"></a>
+  <a href="https://github.com/Amritanshu355/Quantum-Risk-Analyzer"><img width="49%" src="risk.png" alt="Quantum Risk Analyzer — Streamlit and Plotly"></a>
+  <a href="https://github.com/Amritanshu355/Ai-powered-test-automation-framework-Web-API-Testing"><img width="49%" src="tests.png" alt="AI Test Automation — TypeScript and Playwright"></a>
 </p>
 
-<img width="100%" src="assets/github.png" alt="GitHub activity">
+<img width="100%" src="github.png" alt="GitHub activity">
 
 <p align="center">
-  <a href="https://github.com/Amritanshu355?tab=overview"><img align="middle" width="68%" src="assets/activity.svg" alt="Animated contribution snake — saved snapshot of my GitHub activity"></a>
-  <img align="middle" width="30%" src="assets/icons.png" alt="Decorative icons for software development, security and AI">
+  <a href="https://github.com/Amritanshu355?tab=overview"><img align="middle" width="68%" src="activity.svg" alt="Animated contribution snake — saved snapshot of my GitHub activity"></a>
+  <img align="middle" width="30%" src="icons.png" alt="Decorative icons for software development, security and AI">
 </p>
 
 <details>
