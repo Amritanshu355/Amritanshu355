@@ -28,6 +28,35 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
+      - name: Grow one segment per contribution day eaten
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          import xml.etree.ElementTree as ET
+          
+          for path in Path('dist').glob('*.svg'):
+              svg = path.read_text()
+              bites = sorted(float(t) for t in re.findall(
+                  r'@keyframes c\w+\{[\d.]+%\{fill:var\(--c\d+\)\}([\d.]+)%,100%', svg))
+              assert len(bites) == svg.count('class="c c')
+              duration = int(re.search(r'\.s\{[^}]*?(\d+)ms', svg)[1])
+              tail = re.search(r'<rect class="s s3"[^>]*/>', svg)[0]
+              css, parts = [], []
+              for i, time in enumerate(bites, 1):
+                  # Replay the last segment one additional grid step behind per bite.
+                  delay = i * 100 - duration
+                  css.append(f'@keyframes grow{i}{{0%{{opacity:0}}{time}%{{opacity:1}}100%{{opacity:1}}}}')
+                  segment = tail.replace('<rect ', f'<rect style="animation-delay:{delay}ms" ')
+                  parts.append(f'<g style="animation:grow{i} {duration}ms steps(1,end) infinite">{segment}</g>')
+              svg = svg.replace('</style>', ''.join(css)+'</style>', 1)
+              svg = svg.replace('<rect class="s s0"', ''.join(reversed(parts))+'<rect class="s s0"', 1)
+              ET.fromstring(svg)
+              assert svg.count('animation:grow') == len(bites)
+              path.write_text(svg)
+              print(path, len(bites), 'growth steps')
+          PY
+
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
