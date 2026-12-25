@@ -1,0 +1,71 @@
+name: Refresh public pull requests
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+  push:
+    paths:
+      - '.github/workflows/profile-prs.yml'
+permissions:
+  contents: write
+concurrency: profile-prs
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh public activity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from datetime import datetime, timezone
+          import json, os, re, urllib.parse, urllib.request
+          
+          def search(extra):
+              params = urllib.parse.urlencode(dict(q='author:Amritanshu355 is:pr is:public '+extra, sort='updated', per_page=5))
+              req = urllib.request.Request('https://api.github.com/search/issues?'+params,
+                  headers={'Authorization':'Bearer '+os.environ['GH_TOKEN']})
+              with urllib.request.urlopen(req, timeout=30) as response:
+                  data = json.load(response)
+              if data['incomplete_results']:
+                  raise RuntimeError('Incomplete search')
+              return data
+          
+          all_pr, opened, merged = map(search, ['', 'is:open', 'is:merged'])
+          a,b,c = [x['total_count'] for x in (all_pr,opened,merged)]
+          assert a >= b+c and a>0
+          counts = iter([a,b,c,a-b-c])
+          svg = Path('profile-dark.svg')
+          head, card = svg.read_text().split('<title>Public pull requests on ')
+          date = datetime.now(timezone.utc)
+          day = date.strftime('%d %b %Y')
+          card = date.strftime('%d %B %Y') + '</title>' + card.split('</title>',1)[1]
+          card, n = re.subn(r'font-size="45">\d+<',lambda m: 'font-size="45">'+str(next(counts))+'<',card)
+          assert n==4
+          card = re.sub(r'font-size="21">[^<]+<','font-size="21">'+day+'<',card,count=1)
+          svg.write_text(head+'<title>Public pull requests on '+card)
+          
+          readme = Path('README.md')
+          before, rest = readme.read_text().split('<summary><strong>Public pull requests')
+          after = rest.split('[Open PRs]',1)[1]
+          rows = ['<summary><strong>Public pull requests · '+day+' UTC</strong></summary>', '',
+                  '| Recently updated | Status | Updated (UTC) |','| --- | --- | --- |']
+          for pr in all_pr['items']:
+              url = pr['html_url']
+              assert re.fullmatch(r'https://github.com/[\w.-]+/[\w.-]+/pull/\d+',url)
+              label = url[19:].replace('/pull/',' #')
+              state = 'Merged' if pr['pull_request'].get('merged_at') else pr['state'].title()
+              rows.append(f"| [{label}]({url}) | {state} | {pr['updated_at'][:10]} |")
+          readme.write_text(before+'\n'.join(rows)+'\n\n[Open PRs]'+after)
+          PY
+      - name: Publish changes
+        run: |
+          git add README.md profile-dark.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public pull requests'
+          git push
