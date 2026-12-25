@@ -3,13 +3,15 @@
 <p align="center"><a href="https://github.com/Amritanshu355/MatRisk-Architecture">MatRisk Architecture</a> · <a href="https://github.com/Amritanshu355/Python-Honeypot-System">Python Honeypot</a> · <a href="https://github.com/Amritanshu355/Quantum-Risk-Analyzer">Quantum Risk Analyzer</a> · <a href="https://github.com/Amritanshu355/Ai-powered-test-automation-framework-Web-API-Testing">AI Test Automation</a></p>
 
 <details>
-<summary><strong>Public pull requests · 22 December 2026</strong></summary>
+<summary><strong>Public pull requests · 25 Dec 2026 UTC</strong></summary>
 
-| Repository | Contribution |
-| --- | --- |
-| [free-model-aggregator #47](https://github.com/AryanPatelx/free-model-aggregator/pull/47) | Preserve an explicit `tool_choice: "none"` when converting API requests. |
-| [compose #657](https://github.com/prodoxx/compose/pull/657) | Fix checks for clauses that refer to a feature’s own criteria. |
-| [ma-lit-bills #26](https://github.com/suffolklitsa/ma-lit-bills/pull/26) | Match plural forms of multi-word topics. |
+| Recently updated | Status | Updated (UTC) |
+| --- | --- | --- |
+| [markedjs/marked #4506](https://github.com/markedjs/marked/pull/4506) | Open | 2026-12-25 |
+| [blixtrade/pumpfun-dev-checker #9](https://github.com/blixtrade/pumpfun-dev-checker/pull/9) | Merged | 2026-12-25 |
+| [google/uuid #241](https://github.com/google/uuid/pull/241) | Open | 2026-12-24 |
+| [clipy-recorder/clipy #1120](https://github.com/clipy-recorder/clipy/pull/1120) | Open | 2026-12-22 |
+| [AryanPatelx/free-model-aggregator #47](https://github.com/AryanPatelx/free-model-aggregator/pull/47) | Merged | 2026-12-22 |
 
 [Open PRs](https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3AAmritanshu355+is%3Aopen) · [Merged PRs](https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3AAmritanshu355+is%3Amerged)
 
