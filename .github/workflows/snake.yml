@@ -3,7 +3,7 @@ name: Generate Contribution Snake
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "47 * * * *"
   workflow_dispatch:
   push:
     branches:
@@ -12,11 +12,14 @@ on:
 permissions:
   contents: write
 
+concurrency: profile-prs
+
 jobs:
   generate:
     runs-on: ubuntu-latest
 
     steps:
+      - uses: actions/checkout@v4
       - name: Generate Snake
         uses: Platane/snk@v3
         with:
@@ -32,3 +35,27 @@ jobs:
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Refresh embedded profile snake
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          profile = Path('profile-dark.svg')
+          source = profile.read_text()
+          snake = Path('dist/github-contribution-grid-snake-dark.svg').read_text()
+          marker = '<desc>Generated with https://github.com/Platane/snk</desc>'
+          assert source.count(marker) == snake.count(marker) == 1
+          start = source.index(marker)
+          end = source.index('</svg>', start)
+          assert ET.fromstring(snake).get('viewBox') == ET.fromstring(source[source.rindex('<svg ',0,start):end+6]).get('viewBox')
+          updated = source[:start] + snake[snake.index(marker):snake.rindex('</svg>')] + source[end:]
+          ET.fromstring(updated)
+          profile.write_text(updated)
+          PY
+          git add profile-dark.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh embedded contribution snake'
+          git push origin HEAD:main
