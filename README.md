@@ -9,11 +9,11 @@
 
 | Recently updated | Status | Updated (UTC) |
 | --- | --- | --- |
+| [BaaRai/ARTEX #2344](https://github.com/BaaRai/ARTEX/pull/2344) | Open | 2026-12-26 |
 | [google/uuid #241](https://github.com/google/uuid/pull/241) | Closed | 2026-12-25 |
 | [markedjs/marked #4506](https://github.com/markedjs/marked/pull/4506) | Merged | 2026-12-25 |
 | [blixtrade/pumpfun-dev-checker #9](https://github.com/blixtrade/pumpfun-dev-checker/pull/9) | Merged | 2026-12-25 |
 | [clipy-recorder/clipy #1120](https://github.com/clipy-recorder/clipy/pull/1120) | Open | 2026-12-22 |
-| [AryanPatelx/free-model-aggregator #47](https://github.com/AryanPatelx/free-model-aggregator/pull/47) | Merged | 2026-12-22 |
 
 [Open PRs](https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3AAmritanshu355+is%3Aopen) · [Merged PRs](https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3AAmritanshu355+is%3Amerged)
 
