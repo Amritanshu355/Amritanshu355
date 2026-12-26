@@ -1,4 +1,4 @@
-<img src="./profile-dark.svg" width="100%" alt="Amritanshu Anand — applied AI and defensive security. Featured projects, 14 tools, my journey from Netflix data analysis in 2025 to AI projects and open-source contributions in 2026, contribution activity and public pull requests.">
+<img src="https://raw.githubusercontent.com/Amritanshu355/Amritanshu355/main/profile-dark.svg?v=yearly-journey-1" width="100%" alt="Amritanshu Anand — applied AI and defensive security. Featured projects, 14 tools, my journey from Netflix data analysis in 2025 to AI projects and open-source contributions in 2026, contribution activity and public pull requests.">
 
 <p align="center"><a href="https://github.com/Amritanshu355/MatRisk-Architecture">MatRisk Architecture</a> · <a href="https://github.com/Amritanshu355/Python-Honeypot-System">Python Honeypot</a> · <a href="https://github.com/Amritanshu355/Quantum-Risk-Analyzer">Quantum Risk Analyzer</a> · <a href="https://github.com/Amritanshu355/Ai-powered-test-automation-framework-Web-API-Testing">AI Test Automation</a></p>
 
