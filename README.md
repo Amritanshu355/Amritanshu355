@@ -2,21 +2,8 @@
 
 <p align="center"><a href="https://github.com/Amritanshu355/MatRisk-Architecture">MatRisk Architecture</a> · <a href="https://github.com/Amritanshu355/Python-Honeypot-System">Python Honeypot</a> · <a href="https://github.com/Amritanshu355/Quantum-Risk-Analyzer">Quantum Risk Analyzer</a> · <a href="https://github.com/Amritanshu355/Ai-powered-test-automation-framework-Web-API-Testing">AI Test Automation</a></p>
 
-## 🧭 My Journey
-
-```mermaid
-timeline
-    title Amritanshu's Dev Timeline
-    2025 : Data analysis
-         : Netflix movie analysis
-    2026 : Customer churn prediction
-         : Quantum Risk Analyzer
-         : AI test automation
-         : Merged PRs in marked and pumpfun-dev-checker
-    Next : ThreatGraph X
-         : Map connections between security events
-```
-
+<a name="-my-journey"></a>
+<img src="./journey-dark.svg" width="100%" alt="My Journey — 2025: Netflix data analysis. 2026: customer churn prediction, Quantum Risk Analyzer, AI test automation and merged PRs in marked and pumpfun-dev-checker. Next: ThreatGraph X to map connections between security events.">
 <img src="./profile-dark.svg?v=activity-2" width="100%" alt="GitHub activity, contribution graph and public pull requests">
 
 <details>
