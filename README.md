@@ -2,6 +2,22 @@
 
 <p align="center"><a href="https://github.com/Amritanshu355/MatRisk-Architecture">MatRisk Architecture</a> · <a href="https://github.com/Amritanshu355/Python-Honeypot-System">Python Honeypot</a> · <a href="https://github.com/Amritanshu355/Quantum-Risk-Analyzer">Quantum Risk Analyzer</a> · <a href="https://github.com/Amritanshu355/Ai-powered-test-automation-framework-Web-API-Testing">AI Test Automation</a></p>
 
+## 🧭 My Journey
+
+```mermaid
+timeline
+    title Amritanshu's Dev Timeline
+    2025 : Data analysis
+         : Netflix movie trends
+    2026 · Projects : AI test automation
+                    : Python Honeypot
+                    : Quantum Risk Analyzer
+    2026 · Open source : Merged pull requests
+                       : marked and pumpfun-dev-checker
+    Next : ThreatGraph X
+         : Map connections between security events
+```
+
 <details>
 <summary><strong>Public pull requests · 26 Dec 2026 UTC</strong></summary>
 
