@@ -1,6 +1,23 @@
-<img src="https://raw.githubusercontent.com/Amritanshu355/Amritanshu355/main/profile-dark.svg?v=yearly-journey-1" width="100%" alt="Amritanshu Anand — applied AI and defensive security. Featured projects, 14 tools, my journey from Netflix data analysis in 2025 to AI projects and open-source contributions in 2026, contribution activity and public pull requests.">
+<img src="./featured-projects.svg" width="100%" alt="Amritanshu Anand — AI and cybersecurity, tools and featured projects">
 
 <p align="center"><a href="https://github.com/Amritanshu355/MatRisk-Architecture">MatRisk Architecture</a> · <a href="https://github.com/Amritanshu355/Python-Honeypot-System">Python Honeypot</a> · <a href="https://github.com/Amritanshu355/Quantum-Risk-Analyzer">Quantum Risk Analyzer</a> · <a href="https://github.com/Amritanshu355/Ai-powered-test-automation-framework-Web-API-Testing">AI Test Automation</a></p>
+
+## 🧭 My Journey
+
+```mermaid
+timeline
+    title Amritanshu's Dev Timeline
+    2025 : Data analysis
+         : Netflix movie analysis
+    2026 : Customer churn prediction
+         : Quantum Risk Analyzer
+         : AI test automation
+         : Merged PRs in marked and pumpfun-dev-checker
+    Next : ThreatGraph X
+         : Map connections between security events
+```
+
+<img src="./profile-dark.svg?v=activity-2" width="100%" alt="GitHub activity, contribution graph and public pull requests">
 
 <details>
 <summary><strong>Public pull requests · 26 Dec 2026 UTC</strong></summary>
