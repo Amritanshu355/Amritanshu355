@@ -9,7 +9,7 @@
 
 | Recently updated | Status | Updated (UTC) |
 | --- | --- | --- |
-| [Arthur-Ficial/apfel-mcp #9](https://github.com/Arthur-Ficial/apfel-mcp/pull/9) | Open | 2026-12-27 |
+| [Arthur-Ficial/apfel-mcp #9](https://github.com/Arthur-Ficial/apfel-mcp/pull/9) | Open | 2026-12-28 |
 | [BaaRai/ARTEX #2411](https://github.com/BaaRai/ARTEX/pull/2411) | Open | 2026-12-27 |
 | [BaaRai/ARTEX #2410](https://github.com/BaaRai/ARTEX/pull/2410) | Open | 2026-12-27 |
 | [BaaRai/ARTEX #2344](https://github.com/BaaRai/ARTEX/pull/2344) | Open | 2026-12-26 |
