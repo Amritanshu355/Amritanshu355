@@ -9,11 +9,11 @@
 
 | Recently updated | Status | Updated (UTC) |
 | --- | --- | --- |
+| [blixtrade/blixtrade #10](https://github.com/blixtrade/blixtrade/pull/10) | Merged | 2026-12-29 |
+| [blixtrade/blixtrade #11](https://github.com/blixtrade/blixtrade/pull/11) | Open | 2026-12-29 |
+| [triton-inference-server/pytriton #122](https://github.com/triton-inference-server/pytriton/pull/122) | Open | 2026-12-29 |
 | [bottlepy/bottle #1567](https://github.com/bottlepy/bottle/pull/1567) | Closed | 2026-12-28 |
 | [BaaRai/ARTEX #2344](https://github.com/BaaRai/ARTEX/pull/2344) | Merged | 2026-12-28 |
-| [Arthur-Ficial/apfel-mcp #9](https://github.com/Arthur-Ficial/apfel-mcp/pull/9) | Open | 2026-12-28 |
-| [BaaRai/ARTEX #2411](https://github.com/BaaRai/ARTEX/pull/2411) | Open | 2026-12-27 |
-| [BaaRai/ARTEX #2410](https://github.com/BaaRai/ARTEX/pull/2410) | Open | 2026-12-27 |
 
 [Open PRs](https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3AAmritanshu355+is%3Aopen) · [Merged PRs](https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3AAmritanshu355+is%3Amerged)
 
