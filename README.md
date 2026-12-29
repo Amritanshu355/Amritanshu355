@@ -9,11 +9,11 @@
 
 | Recently updated | Status | Updated (UTC) |
 | --- | --- | --- |
-| [blixtrade/blixtrade #10](https://github.com/blixtrade/blixtrade/pull/10) | Merged | 2026-12-29 |
-| [blixtrade/blixtrade #11](https://github.com/blixtrade/blixtrade/pull/11) | Open | 2026-12-29 |
+| [standardgalactic/algorithm-zoo #2](https://github.com/standardgalactic/algorithm-zoo/pull/2) | Open | 2026-12-29 |
+| [BaaRai/ARTEX #2410](https://github.com/BaaRai/ARTEX/pull/2410) | Open | 2026-12-29 |
+| [suffolklitsa/ma-lit-bills #26](https://github.com/suffolklitsa/ma-lit-bills/pull/26) | Open | 2026-12-29 |
 | [triton-inference-server/pytriton #122](https://github.com/triton-inference-server/pytriton/pull/122) | Open | 2026-12-29 |
-| [bottlepy/bottle #1567](https://github.com/bottlepy/bottle/pull/1567) | Closed | 2026-12-28 |
-| [BaaRai/ARTEX #2344](https://github.com/BaaRai/ARTEX/pull/2344) | Merged | 2026-12-28 |
+| [blixtrade/blixtrade #10](https://github.com/blixtrade/blixtrade/pull/10) | Merged | 2026-12-29 |
 
 [Open PRs](https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3AAmritanshu355+is%3Aopen) · [Merged PRs](https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3AAmritanshu355+is%3Amerged)
 
