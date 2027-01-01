@@ -9,7 +9,7 @@
 
 | Recently updated | Status | Updated (UTC) |
 | --- | --- | --- |
-| [go-test/deep #112](https://github.com/go-test/deep/pull/112) | Open | 2026-12-31 |
+| [go-test/deep #112](https://github.com/go-test/deep/pull/112) | Open | 2027-01-01 |
 | [blixtrade/blixtrade #11](https://github.com/blixtrade/blixtrade/pull/11) | Merged | 2026-12-31 |
 | [standardgalactic/algorithm-zoo #2](https://github.com/standardgalactic/algorithm-zoo/pull/2) | Open | 2026-12-29 |
 | [BaaRai/ARTEX #2410](https://github.com/BaaRai/ARTEX/pull/2410) | Open | 2026-12-29 |
