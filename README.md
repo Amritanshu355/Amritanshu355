@@ -9,11 +9,11 @@
 
 | Recently updated | Status | Updated (UTC) |
 | --- | --- | --- |
+| [antchfx/xpath #227](https://github.com/antchfx/xpath/pull/227) | Open | 2027-01-02 |
 | [go-test/deep #112](https://github.com/go-test/deep/pull/112) | Open | 2027-01-01 |
 | [blixtrade/blixtrade #11](https://github.com/blixtrade/blixtrade/pull/11) | Merged | 2026-12-31 |
 | [standardgalactic/algorithm-zoo #2](https://github.com/standardgalactic/algorithm-zoo/pull/2) | Open | 2026-12-29 |
 | [BaaRai/ARTEX #2410](https://github.com/BaaRai/ARTEX/pull/2410) | Open | 2026-12-29 |
-| [suffolklitsa/ma-lit-bills #26](https://github.com/suffolklitsa/ma-lit-bills/pull/26) | Open | 2026-12-29 |
 
 [Open PRs](https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3AAmritanshu355+is%3Aopen) · [Merged PRs](https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3AAmritanshu355+is%3Amerged)
 
